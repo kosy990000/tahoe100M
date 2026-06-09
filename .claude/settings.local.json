@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(nohup python save_h5ad_by_cellline.py)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(sudo apt-get install -y reptyr)",
+      "Bash(tmux new-session *)",
+      "Bash(tmux capture-pane *)",
+      "Bash(ps -p 830634 -o pid,cmd --no-headers)",
+      "Bash(ps -p 830771 -o pid,cmd --no-headers)",
+      "Bash(tmux send-keys *)",
+      "Bash(journalctl -k --since \"2026-05-26 14:00:00\")",
+      "Bash(bash *)"
+    ]
+  }
+}
